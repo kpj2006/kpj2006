@@ -1,5 +1,5 @@
 # <div align="center" style="font-size: 36px;">
-Namaste 🙏 I'm Karun Pacholi
+नमस्ते I'm Karun Pacholi
 </div>
 
 <!-- <p align="center">
@@ -9,11 +9,11 @@ Namaste 🙏 I'm Karun Pacholi
   <a href="https://github.com/kpj2006"><img src="https://img.shields.io/badge/GitHub-kpj2006-black?style=flat-square&logo=github"></a>
 </p> -->
 
-<div align="center">
+<!-- <div align="center">
   <img src="./tenorgif.gif" alt="Welcome GIF" width="700">
-</div>
+</div> -->
 
-## <span style="font-size: 30px;">About ME 💬</span>
+<!-- ## <span style="font-size: 30px;">About ME 💬</span> -->
 
 <img align="right" src="./spikegif.webp" width="300">
 
@@ -141,11 +141,11 @@ I'm a 20-year-old software developer passionate about building scalable systems 
 
 </div>
 
-<div align="center">
+<!-- <div align="center">
 
   ![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=00FF00&center=true&vCenter=true&width=435&lines=Debugging+the+universe...;Compiling+cosmic+code...;Decrypting+alien+transmissions...;Loading+next+adventure...)
 
-</div>
+</div> -->
 
 <!-- <p align="center">
   <a href="https://github.com/kpj2006?tab=repositories&sort=stargazers">
