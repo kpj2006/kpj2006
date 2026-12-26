@@ -17,16 +17,16 @@ Namaste 🙏 I'm Karun Pacholi
 
 <img align="right" src="./spikegif.webp" width="300">
 
-<span style="font-size: 18px;">
+<!-- <span style="font-size: 18px;">
 I'm a 20-year-old software developer passionate about building scalable systems across Web3, AI, and cloud infrastructure. I enjoy developing blockchain applications, backend services, and automation workflows while exploring intelligent systems powered by LLMs and modern AI.
 
 ### Open Source is everything for me.
-</span>
+</span> -->
 
-- 🌱 **Currently Learning:** Distributed Systems, Advanced Backend Engineering, AI Infrastructure, WebAssembly
-- 🔭 **Building:** Web3 applications, AI-powered developer tools, automation platforms, and cloud-native services
-- 💬 **Ask Me About:** System Design, DevOps, Web3, AI, Backend Development, and Open Source
-- ⚡ **Interests:** Distributed Systems, Developer Experience, Cloud Infrastructure, and Emerging Technologies
+-  **Currently Learning:** Distributed Systems, Advanced Backend Engineering, AI Infrastructure, WebAssembly
+-  **Building:** Web3 applications, AI-powered developer tools, automation platforms, and cloud-native services
+-  **Ask Me About:** System Design, DevOps, Web3, AI, Backend Development, and Open Source
+-  **Interests:** Distributed Systems, Developer Experience, Cloud Infrastructure, and Emerging Technologies
 
 
 
@@ -111,11 +111,11 @@ I'm a 20-year-old software developer passionate about building scalable systems 
 
 
 
-<div align="center">
+<!-- <div align="center">
   <p>Ready to embark on an epic coding adventure? Whether you want to debug the matrix, raid a digital dungeon, or just chat about the latest tech, I'm your player two! 🕹️👾</p>
 </div>
 
-<div align="center">
+<div align="center"> -->
 
 <!--  [![Email](https://img.shields.io/badge/Email-FF4500?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jaihanumanji2006@gmail.com)
   [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/karun-pacholi-1356b3285/)
